@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffdae8">
+  <meta name="description" content="A little corner of Equestria, made with love just for you.">
+  <title>You're My Kind of Magic ♡</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="letter.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-star" aria-hidden="true">✦</span> our little equestria</a>
+    <nav aria-label="Main navigation">
+      <a href="#letter">A love letter <span>♡</span></a>
+      <button type="button" class="sound-button" id="sound-button" aria-controls="theme-music" title="My Little Pony: Friendship Is Magic opening theme" disabled>
+        <span aria-hidden="true">♫</span> <span id="sound-label">Play theme</span>
+      </button>
+    </nav>
+  </header>
+  <audio id="theme-music" src="assets/friendship-is-magic-theme.mp3" preload="none" loop></audio>
+  <main id="home">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="sparkles" aria-hidden="true"></div>
+      <div class="falling-flowers" aria-hidden="true"></div>
+      <div class="cloud cloud-one" aria-hidden="true"></div>
+      <div class="cloud cloud-two" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-message">
+          <p class="eyebrow"><span></span> A LITTLE MAGIC, JUST FOR YOU</p>
+          <h1 id="hero-title">Of all the magic<br>in Equestria,<br><em>you’re my favorite.</em></h1>
+          <p class="hero-copy">Somewhere between the rainbows and the stars,<br> I found my favorite person. <span>It’s you, silly.</span></p>
+          <a class="primary-button" href="#letter">I made you something <span aria-hidden="true">♡</span></a>
+        </div>
+        <div class="scene" role="group" aria-label="Two pony postage stamps beneath a rainbow">
+          <div class="rainbow" aria-hidden="true"></div>
+          <span class="scene-star star-one" aria-hidden="true">✧</span>
+          <span class="scene-star star-two" aria-hidden="true">✦</span>
+          <figure class="pony-stamp twilight-stamp">
+            <div class="portrait">
+              <div class="cameo">
+                <img src="assets/twilight-sparkle.png" width="323" height="439" alt="Twilight Sparkle smiling, with a violet mane and pink streak.">
+              </div>
+            </div>
+            <figcaption>Twilight Sparkle</figcaption>
+          </figure>
+          <figure class="pony-stamp pinkie-stamp">
+            <div class="portrait">
+              <div class="cameo">
+                <img src="assets/pinkie-pie.png" width="393" height="476" alt="Pinkie Pie smiling, with big blue eyes and a curly pink mane.">
+              </div>
+            </div>
+            <figcaption>Pinkie Pie</figcaption>
+          </figure>
+          <div class="postmark" aria-hidden="true">
+            <span>♡</span><i></i><i></i><i></i>
+          </div>
+          <p class="scene-caption">you + me + a little bit of magic</p>
+        </div>
+      </div>
+    </section>
+    <div class="ribbon" aria-hidden="true"><span>✧ a love as lovely as you</span><span>♡ friendship is magic. you are more.</span><span>✧ my favorite kind of forever</span></div>
+    <section class="letter-section" id="letter" aria-labelledby="letter-title">
+      <div class="falling-flowers" aria-hidden="true"></div>
+      <p class="eyebrow">DELIVERED WITH LOVE, FROM MY HEART TO YOURS</p>
+      <h2 id="letter-title">A little letter.<br><em>A whole lot of love.</em></h2>
+      <p class="section-copy">There are things my heart wants you to know.</p>
+      <button type="button" class="envelope-button" id="open-letter" aria-haspopup="dialog" aria-controls="letter-dialog" aria-label="Open your love letter">
+        <span class="envelope" aria-hidden="true">
+          <span class="envelope-note">to my favorite person ♡</span>
+          <span class="envelope-flap"></span>
+          <span class="wax-seal">♡</span>
+        </span>
+        <span class="envelope-label">Open your letter <span aria-hidden="true">↗</span></span>
+      </button>
+    </section>
+    <section class="promise" aria-label="A sweet little promise"><span aria-hidden="true">✧</span><p>In every universe, in every little adventure,<br><em>I’d still choose you.</em></p><span aria-hidden="true">✧</span></section>
+  </main>
+  <footer>
+    <a class="brand" href="#home"><span class="brand-star" aria-hidden="true">✦</span> our little equestria</a>
+    <p>Made with a full heart &amp; a little pony magic <span>♡</span></p>
+    <small>
+      <a href="https://commons.wikimedia.org/wiki/File:Twilight_Sparkle_character.png">Twilight Sparkle</a> and
+      <a href="https://commons.wikimedia.org/wiki/File:Pinkie_Pie_character.png">Pinkie Pie</a> portraits by Hasbro Australia.
+      Cropped for this fan-made love note under <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.
+    </small>
+  </footer>
+  <dialog id="letter-dialog" aria-labelledby="dialog-title"><button class="close-dialog" id="close-letter" aria-label="Close letter">×</button><div class="letter-paper"><p class="eyebrow">FOR YOUR EYES & YOUR HEART ONLY</p><span class="letter-ornament" aria-hidden="true">♡</span><h2 id="dialog-title"></h2><div id="letter-body"></div><p class="letter-signoff" id="letter-signoff"></p><button class="little-button" id="send-love">Sending a little love back ♡</button><p id="love-message" role="status"></p></div></dialog>
+</body>
+</html>
